@@ -1,0 +1,15 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated data
+Dataframes/*.csv
+Dataframes/*.xlsx
+
+# IDE
+.vscode/
