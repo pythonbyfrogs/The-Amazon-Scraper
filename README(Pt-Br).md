@@ -58,11 +58,12 @@ Os sites monitorados são:
 [2] Switch Browser # Muda o web browser
 [3] Exit # Encerra o programa
 ```
-Caso [1]:
+**Caso [1]:**
 - Pergunta pelo marketplace Amazon.
 - (Raspa-o)
 - Pergunta pelo formato da planilha.
-Caso [2]:
+
+**Caso [2]:**
 - Pergunta pelo web browser a ser utilizado
 - Salva-o em Config/settings.json
 ### Beba mais água. 🥤

@@ -62,6 +62,7 @@ The monitored sites are:
 - Ask for the desired Amazon marketplace.
 - (Scraps it)
 - Ask for the desired spreadsheet format.
+
 **If [2]:**
 - Ask your web browser
 - Puts it into Config/settings.json
