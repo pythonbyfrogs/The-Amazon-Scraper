@@ -58,11 +58,11 @@ The monitored sites are:
 [2] Switch Browser # Change web browser
 [3] Exit # Exits... I think
 ```
-If [1]:
+**If [1]:**
 - Ask for the desired Amazon marketplace.
 - (Scraps it)
 - Ask for the desired spreadsheet format.
-If [2]:
+**If [2]:**
 - Ask your web browser
 - Puts it into Config/settings.json
 ### Drink more water. 🥤
