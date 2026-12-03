@@ -13,7 +13,7 @@
 1. Clone o repositório:
  ```bash
 git clone https://github.com/pythonbyfrogs/The-Amazon-Scraper
-cd "The Amazon Scraper"
+cd "The-Amazon-Scraper"
 ```
 2. Instale as dependências:
 ```bash
